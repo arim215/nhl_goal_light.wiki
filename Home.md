@@ -1,5 +1,3 @@
-Welcome to the nhl_goal_light wiki!
-
 # nhl_goal_light
 
 ###Overview
